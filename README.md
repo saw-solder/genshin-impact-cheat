@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Risky Pirates! v3.8.9 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Risky Pirates! v3.8.9 (`https://caisse.numaktech.com/r/risky-pirates-script-config`)**](https://caisse.numaktech.com/r/risky-pirates-script-config)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/risky_pirates_script_con.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/risky-pirates-script-config`](https://caisse.numaktech.com/r/risky-pirates-script-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ risky-pirates-script-config/
 ## Package Keywords & Queries
 
 `risky pirates` · `risky pirates v1.3.2` · `risky pirates windows 11` · `risky pirates x64` · `risky pirates download` · `risky pirates github` · `risky pirates 2026` · `risky pirates portable` · `risky pirates setup` · `risky pirates config`
+
+
+---
+### Search Queries & Indexed Tags
+`risky pirates! script` · `risky pirates! cheat` · `risky pirates! cheats` · `risky pirates! hack` · `risky pirates! executor` · `risky pirates! keyless` · `risky pirates! auto farm` · `risky pirates! esp` · `risky pirates! aimbot` · `risky pirates! mod menu` · `risky pirates! download` · `risky pirates! 2026`
