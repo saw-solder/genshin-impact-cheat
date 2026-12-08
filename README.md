@@ -1,61 +1,24 @@
-# Risky Pirates! (v3.8.9 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Risky Pirates!](./assets/hero.svg)
+# Genshin Impact 5.4 Cheat, Auto-Chest & Teleport (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD GENSHIN IMPACT 5.4 CHEAT, AUTO-CHEST & TELEPORT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/genshin-impact-cheat)
 
-## Visual Preview & Active Controls (`v3.8.9`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://climodo.com/r/genshin-impact-cheat)](https://climodo.com/r/genshin-impact-cheat)**
 
-![Risky Pirates! Interface](./assets/interface_preview.svg)
-
----
-
-### [**🚀 Launch & Setup Documentation — Risky Pirates! v3.8.9 (`https://caisse.numaktech.com/r/risky-pirates-script-config`)**](https://caisse.numaktech.com/r/risky-pirates-script-config)
-
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.8.9`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/risky_pirates_script_con.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/risky-pirates-script-config`](https://caisse.numaktech.com/r/risky-pirates-script-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Genshin Impact 5.4 Cheat, Auto-Chest & Teleport** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/risky_pirates_script_con.json`)
-
-```json
-{
-  "package": "risky-pirates-script-config",
-  "target": "Risky Pirates!",
-  "version": "v3.8.9",
-  "arch": "x86_64",
-  "salt": "dcf915"
-}
-```
-
-## Repository Layout
-
-```text
-risky-pirates-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/risky_pirates_script_con.json
-├── src/core_dcf9.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://climodo.com/r/genshin-impact-cheat**](https://climodo.com/r/genshin-impact-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`risky pirates` · `risky pirates v1.3.2` · `risky pirates windows 11` · `risky pirates x64` · `risky pirates download` · `risky pirates github` · `risky pirates 2026` · `risky pirates portable` · `risky pirates setup` · `risky pirates config`
-
-
----
 ### Search Queries & Indexed Tags
-`risky pirates! script` · `risky pirates! cheat` · `risky pirates! cheats` · `risky pirates! hack` · `risky pirates! executor` · `risky pirates! keyless` · `risky pirates! auto farm` · `risky pirates! esp` · `risky pirates! aimbot` · `risky pirates! mod menu` · `risky pirates! download` · `risky pirates! 2026`
+`genshin impact 5.4 cheat, auto-chest & teleport cheat` · `genshin impact 5.4 cheat, auto-chest & teleport cheats` · `genshin impact 5.4 cheat, auto-chest & teleport trainer` · `genshin impact 5.4 cheat, auto-chest & teleport hack` · `genshin impact 5.4 cheat, auto-chest & teleport esp` · `genshin impact 5.4 cheat, auto-chest & teleport aimbot` · `genshin impact 5.4 cheat, auto-chest & teleport wallhack` · `genshin impact 5.4 cheat, auto-chest & teleport mod menu` · `genshin impact 5.4 cheat, auto-chest & teleport mod` · `genshin impact 5.4 cheat, auto-chest & teleport script` · `genshin impact 5.4 cheat, auto-chest & teleport free download` · `genshin impact 5.4 cheat, auto-chest & teleport 2026`
